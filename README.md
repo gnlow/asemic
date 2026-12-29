@@ -52,5 +52,6 @@ export class MyClass2 {
     - but maybe try to keep args 1-2 please
     - maybe use `.fromBlahblah(...)` instead? up to you tho
 - use trailing comma
+- use 4 space indent
 - no semicolon, seriously
   - few exception: `for`, `;[].forEach()` thingy
