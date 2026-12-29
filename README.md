@@ -1,4 +1,4 @@
-# asemic
+# asemic ts style guide
 ```ts
 export const myFunc =
 <T extends SomeLongGeneric>
@@ -35,8 +35,6 @@ export class MyClass2 {
     }
 }
 ```
-- no semicolon, seriously
-  - few exception: `for`, `;[].forEach()` thingy
 - no single-quot
 - reduce space on arithmetic expr (`123*45+6`)
     - when it becoms too long, put space in a plausible way
@@ -54,3 +52,5 @@ export class MyClass2 {
     - but maybe try to keep args 1-2 please
     - maybe use `.fromBlahblah(...)` instead? up to you tho
 - use trailing comma
+- no semicolon, seriously
+  - few exception: `for`, `;[].forEach()` thingy
